@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 模型权重（体积大，请自行从 HuggingFace / ModelScope 下载）
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# 数据：本仓库不包含任何图像与标注
+data/
+results/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.jsonl
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store

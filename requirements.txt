@@ -1,0 +1,11 @@
+# Core experiment dependencies (versions used in the paper)
+torch>=2.6.0
+torchvision
+transformers>=4.45.0
+pillow>=11.0.0
+numpy
+scipy
+
+# Fine-tuning is run through LLaMA-Factory (installed separately):
+#   git clone https://github.com/hiyouga/LLaMA-Factory.git
+#   pip install -e ".[torch,metrics]"

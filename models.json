@@ -1,0 +1,43 @@
+[
+  {
+    "tag": "qwen2.5-vl-3b",
+    "path": "/workspace/test/model/Qwen2.5-VL-3B-Instruct",
+    "vendor": "Alibaba",
+    "family": "Qwen2.5-VL",
+    "params": "3B",
+    "note": "同家族小模型，测规模效应"
+  },
+  {
+    "tag": "qwen2.5-vl-7b",
+    "path": "/workspace/test/model/Qwen2.5-VL-7B-Instruct",
+    "vendor": "Alibaba",
+    "family": "Qwen2.5-VL",
+    "params": "7B",
+    "note": "基线（第二轮已跑）"
+  },
+  {
+    "tag": "qwen3-vl-4b",
+    "path": "/workspace/test/model/Qwen3-VL-4B-Instruct",
+    "vendor": "Alibaba",
+    "family": "Qwen3-VL",
+    "params": "4B",
+    "note": "新一代，测代际差异"
+  },
+  {
+    "tag": "internvl3-8b",
+    "path": "/workspace/test/model/InternVL3-8B",
+    "vendor": "OpenGVLab",
+    "family": "InternVL3",
+    "params": "8B",
+    "backend": "internvl",
+    "note": "不同厂商，测是否普遍现象（自定义代码，需专用 backend）"
+  },
+  {
+    "tag": "qwen2.5-vl-7b-negctl",
+    "path": "/workspace/test/舌象多模态/results/merged_qwen25vl7b_negctl",
+    "vendor": "Alibaba (LoRA 微调)",
+    "family": "Qwen2.5-VL",
+    "params": "7B",
+    "note": "步骤10 负控微调后（负控幻觉率 0.525→0.000，真实舌象召回保持 1.000）；demo 默认"
+  }
+]

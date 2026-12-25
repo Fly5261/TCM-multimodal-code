@@ -1,0 +1,10 @@
+### 合并 LoRA 到基座，输出完整模型供评测脚本加载
+model_name_or_path: /workspace/test/model/Qwen2.5-VL-7B-Instruct
+adapter_name_or_path: /workspace/test/舌象多模态/results/lora_negctl_qwen25vl7b
+template: qwen2_vl
+trust_remote_code: true
+finetuning_type: lora
+export_dir: /workspace/test/舌象多模态/results/merged_qwen25vl7b_negctl
+export_size: 4
+export_device: cpu
+export_legacy_format: false
